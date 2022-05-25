@@ -1,1 +1,1 @@
-Welcome to the SCANTEC wiki!
+Bem-vindo à Wiki do Grupo de Avaliação de Modelos (GAM).
