@@ -18,6 +18,6 @@ O Sistema Comunitário de Avaliação de modelos Numéricos de Tempo E Clima (SC
 * Carlos Ribeiro
 * Tarcisio Barbosa
 * Valter Oliveira
-* Wanderson Santos
+* [Wanderson Santos](https://github.com/Wanhenri)
 
 O repositório com o histórico dos desenvolvimentos pode ser encontrado em https://github.com/GAM-DIMNT-CPTEC/SCANTEC.
