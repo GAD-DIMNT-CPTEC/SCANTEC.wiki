@@ -4,16 +4,16 @@ O Sistema Comunitário de Avaliação de modelos Numéricos de Tempo E Clima (SC
 
 ## Lista dos contribuidores para o código do SCANTEC
 
-* Ariane Frassoni
+* [Ariane Frassoni](https://github.com/afrassoni)
 * Arletis Roque
-* Carlos Bastarz
+* [Carlos Bastarz](https://github.com/cfbastarz)
 * Claudio Pavani
 * Derek Schubert
-* Fabio Diniz
+* [Fabio Diniz](https://github.com/fabiolrdiniz)
 * Helena Azevedo
-* João Gerd (*criador*)
+* [João Gerd](https://github.com/joaogerd) (*criador*)
 * Lucas Amarante
-* Luiz Sapucci
+* [Luiz Sapucci](https://github.com/sapucci)
 * Paulo Dias
 * Carlos Ribeiro
 * Tarcisio Barbosa
